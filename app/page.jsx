@@ -628,7 +628,7 @@ export default function Home() {
       <nav className="nav" aria-label="Main">
         <div className="wrap">
           <a className="logo" href="#top">
-            Mugdha Gaikwad
+            Mugdha
           </a>
           <div className="links">
             <a className="link" href="#about">
